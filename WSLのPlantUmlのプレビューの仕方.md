@@ -1,4 +1,4 @@
-`sudo apt install graphviz -y #graphviz`
+`sudo apt install graphviz -y #graphviz`<br>
 `sudo apt install openjdk-18-jre-headless -y # JAVA`
 
 1. 上のコマンドをターミナルで打つ
